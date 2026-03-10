@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="Img Ordner/Website Icon Ordner/Logo Overlay 1.1.png"
+    />
+    <title>[ Twitch ] SDG47 - Spotify &amp; YT Musik - Style 3</title>
+    <link rel="stylesheet" href="sdg47-spotify-&-youtube-widget-style-3.css" />
+    <style></style>
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"
+    ></script>
+    <script defer src="sdg47-spotify-&-youtube-widget-style-3.js"></script>
+  </head>
+  <body>
+    <div id="mainContainerId" class="main-container">
+      <div id="subContainerId" class="sub-container">
+        <!-- Layer 1: Gradient background -->
+        <div
+          id="mainBackgroundColorContainerId"
+          class="main-background-color-container"
+        >
+          <div
+            id="subBackgroundColorContainerId"
+            class="sub-background-color-container"
+          ></div>
+        </div>
+
+        <!-- Layer 2: Blur overlay -->
+        <div id="mainBlurContainerId" class="main-blur-container">
+          <div id="subBlurContainerId" class="sub-blur-container"></div>
+        </div>
+
+        <!-- Layer 3: Album art (left panel — set by JS) -->
+        <div id="mainCoverContainerId" class="main-cover-container">
+          <div id="subCoverContainerId" class="sub-cover-container"></div>
+        </div>
+
+        <!-- Layer 4: Controls -->
+        <div id="mainControlContainerId" class="main-control-container">
+          <!-- Song + Artist text block -->
+          <div id="mainMusicTxtContainerId" class="main-music-txt-container">
+            <div id="songNameContainerId" class="song-name-container">
+              <h1 id="songNameHOneId" class="song-name-h-one">Song Name</h1>
+            </div>
+            <div id="artistNameContainerId" class="artist-name-container">
+              <h2 id="artistNameHTwoId" class="artist-name-h-two">
+                Artist Name
+              </h2>
+            </div>
+          </div>
+
+          <!-- Time + Progress bar -->
+          <div
+            id="mainSongTimeProgressBarContainerId"
+            class="main-song-time-progress-bar-container"
+          >
+            <div id="songTimeTxtContainerId" class="song-time-txt-container">
+              <span id="songTimeTxtId" class="song-time-txt">0:00</span>
+            </div>
+            <div
+              id="mainProgressBarContainerId"
+              class="main-progress-bar-container"
+            >
+              <div
+                id="subProgressBarContainerId"
+                class="sub-progress-bar-container"
+              >
+                <div
+                  id="trackLineContainerId"
+                  class="track-line-container"
+                ></div>
+                <div
+                  id="visualizerContainerId"
+                  class="visualizer-container"
+                ></div>
+                <div
+                  id="trackFillContainerId"
+                  class="track-fill-container"
+                ></div>
+                <div id="knobContainerId" class="knob-container"></div>
+              </div>
+            </div>
+            <div
+              id="songTimeLengthTxtContainerId"
+              class="song-time-length-txt-container"
+            >
+              <span id="songTimeLengthTxtId" class="song-time-length-txt"
+                >0:00</span
+              >
+            </div>
+          </div>
+
+          <!-- Footer: requester -->
+          <div id="footerContainerId" class="footer-container">
+            <div id="mainRequestContainerId" class="main-request-container">
+              <div id="requestImgContainerId" class="request-img-container">
+                <img
+                  width="300"
+                  height="300"
+                  id="requestImgId"
+                  src=""
+                  alt=""
+                  class="request-img"
+                  loading="eager"
+                />
+              </div>
+              <div id="requestNameContainerId" class="request-name-container">
+                <h3 id="requestNameHThreeId" class="request-name-h-three"></h3>
+              </div>
+            </div>
+            <div id="mainVolumeContainerId" class="main-volume-container">
+              <div id="volumeIconContainerId" class="volume-icon-container">
+                <span id="volumeIconId" class="volume-icon material-icons"
+                  >volume_up</span
+                >
+              </div>
+              <div
+                id="subVolumeBarContainerId"
+                class="sub-volume-bar-container"
+              >
+                <div id="volumeBarContainerId" class="volume-bar-container">
+                  <div
+                    id="volumeFillContainerId"
+                    class="volume-fill-container"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
